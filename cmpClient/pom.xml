@@ -48,7 +48,7 @@
 
 		<bouncyCastleVersion>1.86</bouncyCastleVersion>
 		<slf4jApiVersion>2.0.20</slf4jApiVersion>
-		<dependencyCheck.version>13.0.0</dependencyCheck.version>
+		<dependencyCheck.version>13.1.0</dependencyCheck.version>
 		<dependencyCheck.skip>false</dependencyCheck.skip>
 
         <maven.autoPublish>false</maven.autoPublish>
